@@ -1,5 +1,3 @@
-# SLAB FAQ
-
 ### Board ... is not ready, what does it mean?
 
 It means that the board is still doing the checks for the first time, the results are not ready. If this message always stays, please make sure:
