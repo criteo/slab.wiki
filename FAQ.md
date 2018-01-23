@@ -15,7 +15,7 @@ It means that the board is still doing the checks for the first time, the result
 }
 () => {
   // ...
-  // You should not let an exception be thrown outside a Future, otherwise the board hangs
+  // You should not let an exception be thrown outside a Future, otherwise the board will hang
   // ...
   Future.success(/* ... */) 
 }
